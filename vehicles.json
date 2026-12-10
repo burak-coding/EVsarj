@@ -1,0 +1,4710 @@
+{
+  "schemaVersion": 2,
+  "dataVersion": "2026-12-08",
+  "vehicles": [
+    {
+      "id": "togg-t10x-standard-rwd-2023",
+      "make": "Togg",
+      "model": "T10X",
+      "variant": "V1 RWD Standart Menzil",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 52.4,
+        "usableKWh": 50.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": 32,
+        "time20to80Min": 28,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite kaynaklar arasında farklı: EV Database 50,0 kWh, bazı kaynaklar 52,4 kWh (brüt). Net 50,0 kullanıldı.",
+        "Standart Menzil tek batarya kullanır (uzun menzildeki gibi NMC/LFP geçişi yok). Kimyası çelişkili: EV Database, EVKX, Wikipedia NMC; Mube Energy ve Elektrikli Türkiye baştan beri LFP diyor. Togg açıklamıyor; bilinmiyor kabul edildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+          "title": "Wikipedia – Togg T10X (52,4 kWh; 20–80 % 28 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3301/TOGG-T10X-Standard-Range-RWD",
+          "title": "EV Database – TOGG T10X Standard Range RWD (50,0 net, NMC)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://evkx.net/models/togg/t10x/t10x_standard_range_rwd/specifications/",
+          "title": "EVKX – T10X Standard Range RWD (NMC)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.mubeenergy.com/blog/togg-lfp-batarya-gecisi-artilari-eksileri/",
+          "title": "Mube Energy – V1 Standart Menzil (52,4 kWh) başından beri LFP (17.07.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://togg.com.tr/en/t10x",
+          "title": "Togg – T10X (180 kW DC)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://ev-database.org/car/3301/TOGG-T10X-Standard-Range-RWD",
+          "title": "EV Database – 10–80 % 32 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+          "title": "Wikipedia – Togg T10X",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "togg-t10x-long-rwd-2023",
+      "make": "Togg",
+      "model": "T10X",
+      "variant": "Uzun Menzil RWD (NMC, 88,5 kWh)",
+      "years": {
+        "from": 2023,
+        "to": 2026
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 88.5,
+        "usableKWh": 85.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 28,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "V1 ve V2 Uzun Menzil donanımları aynı bataryayı kullanır.",
+        "Mayıs 2026 ve öncesi üretim. Üretici yalnız %20–80 süresini veriyor; eğri bu süreyle ölçeklendi."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3302/TOGG-T10X-Long-Range-RWD",
+          "title": "EV Database – TOGG T10X Long Range RWD (85,0 / 88,5 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.tamindir.com/haber/togg-lfp-batarya-donemi_109961/",
+          "title": "Tamindir – NMC (88,5 kWh) → LFP (89,6 kWh) karşılaştırma tablosu (18.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://www.arenaev.com/togg_t10x_lr_rwd_2022-specs-450.php",
+          "title": "ArenaEV – T10X LR RWD (180 kW, 20–80 % 28 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.grossKWh",
+          "url": "https://evkx.net/models/togg/t10x/t10x_long_range_rwd/specifications/",
+          "title": "EVKX – T10X Long Range RWD (3,5 kWh tampon)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "togg-t10x-long-rwd-lfp-2026",
+      "make": "Togg",
+      "model": "T10X",
+      "variant": "Uzun Menzil RWD (LFP, 89,6 kWh)",
+      "years": {
+        "from": 2026,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 89.6,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 26.5,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "V1 ve V2 Uzun Menzil donanımları aynı bataryayı kullanır.",
+        "Net kapasite yayımlanmadı; brüt × 0,93 tahmini kullanılıyor.",
+        "Haziran 2026'dan itibaren üretimde LFP; NMC stoku bitene kadar iki kimya birlikte teslim edilebilir. Ruhsat/servis kaydından kontrol edin."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.tamindir.com/haber/togg-lfp-batarya-donemi_109961/",
+          "title": "Tamindir – LFP 89,6 kWh, 20–80 % 26,5 dk (18.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.teknolojioku.com/otomobil/togg-t10x-ve-t10fde-lfp-batarya-donemi-basladi-teknik-veriler-guncellendi-6a30d17744c529ede40321d3",
+          "title": "Teknolojioku – Togg LFP bataryaya geçti (16.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.yuzde100yerli.com/en/the-lfp-battery-era-begins-at-togg-technical-data-for-t10x-and-t10f-quietly-updated/",
+          "title": "Yüzde100Yerli – yapılandırıcıda Haziran 2026'dan itibaren LFP",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – %20'den %80'e 26,5 dk, 180 kW DC soketiyle",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10x-4more-awd-2024",
+      "make": "Togg",
+      "model": "T10X",
+      "variant": "V2 4More AWD (NMC, 88,5 kWh)",
+      "years": {
+        "from": 2024,
+        "to": 2026
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 88.5,
+        "usableKWh": 85.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "4More için Togg'un yayımladığı şarj süresi bulunamadı; eğri ölçeklenmeden üretildi.",
+        "Mayıs 2026 ve öncesi üretim."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://evkx.net/models/togg/t10x/t10x_4more_awd/specifications/",
+          "title": "EVKX – T10X 4More AWD (85 kWh net, 180 kW, NMC)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+          "title": "Wikipedia – Togg T10X (CCS 180 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10x-4more-awd-lfp-2026",
+      "make": "Togg",
+      "model": "T10X",
+      "variant": "V2 4More AWD (LFP, 89,6 kWh)",
+      "years": {
+        "from": 2026,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 89.6,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "4More için Togg kapasite ve kimya yayımlamıyor. Uzun menzil paketi (4More aynı paketi kullanır) Haziran 2026'da LFP'ye geçti; 4More'un da geçtiği bu geçişten çıkarıldı (Mube Energy: 'tüm gama tek kimyada'). Doğrudan kaynak yok.",
+        "4More için Togg'un yayımladığı şarj süresi bulunamadı; eğri ölçeklenmeden üretildi.",
+        "Net kapasite yayımlanmadı; brüt × 0,93 tahmini kullanılıyor.",
+        "Haziran 2026'dan itibaren üretimde LFP; NMC stoku bitene kadar iki kimya birlikte teslim edilebilir. Ruhsat/servis kaydından kontrol edin."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.tamindir.com/haber/togg-lfp-batarya-donemi_109961/",
+          "title": "Tamindir – uzun menzil LFP 89,6 kWh (18.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.mubeenergy.com/blog/togg-lfp-batarya-gecisi-artilari-eksileri/",
+          "title": "Mube Energy – NMC kullanan son sürümler de LFP'ye geçti (17.07.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/t10x-4more-obsidian",
+          "title": "Togg – T10X 4More (435 PS, 468 km WLTP)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10f-standard-rwd-2025",
+      "make": "Togg",
+      "model": "T10F",
+      "variant": "V1 RWD Standart Menzil",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 52.4,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 28,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite bulunamadı; brüt × 0,93 tahmini kullanılıyor.",
+        "Standart Menzil tek batarya kullanır (uzun menzildeki gibi NMC/LFP geçişi yok). Kimyası çelişkili: EV Database, EVKX, Wikipedia NMC; Mube Energy ve Elektrikli Türkiye baştan beri LFP diyor. Togg açıklamıyor; bilinmiyor kabul edildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.log.com.tr/togg-t10f-icin-resmi-teknik-veriler-paylasildi/",
+          "title": "LOG – Togg T10F resmi teknik veriler",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://electrive.com/2024/01/11/togg-reveals-electric-saloon-t10f",
+          "title": "electrive – T10F (11 kW standart, 22 kW opsiyon; 20–80 % 28 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.log.com.tr/togg-t10f-icin-resmi-teknik-veriler-paylasildi/",
+          "title": "LOG – tüm versiyonlarda 180 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://electrive.com/2024/01/11/togg-reveals-electric-saloon-t10f",
+          "title": "electrive – 20–80 % 28 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10f-long-rwd-2025",
+      "make": "Togg",
+      "model": "T10F",
+      "variant": "Uzun Menzil RWD (NMC, 88,5 kWh)",
+      "years": {
+        "from": 2025,
+        "to": 2026
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 88.5,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 28,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite bulunamadı; brüt × 0,93 tahmini kullanılıyor.",
+        "Mayıs 2026 ve öncesi üretim."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.log.com.tr/togg-t10f-icin-resmi-teknik-veriler-paylasildi/",
+          "title": "LOG – Togg T10F resmi teknik veriler",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.tamindir.com/haber/togg-lfp-batarya-donemi_109961/",
+          "title": "Tamindir – T10F V2: NMC 88,5 kWh → LFP 89,6 kWh",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://electrive.com/2024/01/11/togg-reveals-electric-saloon-t10f",
+          "title": "electrive – 20–80 % 28 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10f-long-rwd-lfp-2026",
+      "make": "Togg",
+      "model": "T10F",
+      "variant": "Uzun Menzil RWD (LFP, 89,6 kWh)",
+      "years": {
+        "from": 2026,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 89.6,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 26.5,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite yayımlanmadı; brüt × 0,93 tahmini kullanılıyor.",
+        "Haziran 2026'dan itibaren üretimde LFP; NMC stoku bitene kadar iki kimya birlikte teslim edilebilir. Ruhsat/servis kaydından kontrol edin."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.tamindir.com/haber/togg-lfp-batarya-donemi_109961/",
+          "title": "Tamindir – LFP 89,6 kWh, 20–80 % 26,5 dk (18.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.teknolojioku.com/otomobil/togg-t10x-ve-t10fde-lfp-batarya-donemi-basladi-teknik-veriler-guncellendi-6a30d17744c529ede40321d3",
+          "title": "Teknolojioku – Togg LFP bataryaya geçti (16.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.yuzde100yerli.com/en/the-lfp-battery-era-begins-at-togg-technical-data-for-t10x-and-t10f-quietly-updated/",
+          "title": "Yüzde100Yerli – yapılandırıcıda Haziran 2026'dan itibaren LFP",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://togg.com.tr/t10f",
+          "title": "Togg – %20'den %80'e 26,5 dk, 180 kW DC soketiyle",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10f-4more-awd-2025",
+      "make": "Togg",
+      "model": "T10F",
+      "variant": "V2 4More AWD (NMC, 88,5 kWh)",
+      "years": {
+        "from": 2025,
+        "to": 2026
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 88.5,
+        "usableKWh": 85.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Kimya kaynaklar arasında çelişkili (EVKX NMC, evmetra tahmini LFP). NMC kabul edildi.",
+        "4More için Togg'un yayımladığı şarj süresi bulunamadı; eğri ölçeklenmeden üretildi.",
+        "Mayıs 2026 ve öncesi üretim."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://evkx.net/models/togg/t10f/t10f_4more_awd/",
+          "title": "EVKX – T10F 4More AWD (88,5 / 85,0 kWh, NMC, 180 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.evmetra.com/elektrikli-araclar/togg/t10f/v2-4more",
+          "title": "evmetra – T10F V2 4More (180 kW DC, 11 kW AC)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/t10f",
+          "title": "Togg – T10F 4More (320 kW, 4,1 sn, 523 km WLTP)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "togg-t10f-4more-awd-lfp-2026",
+      "make": "Togg",
+      "model": "T10F",
+      "variant": "V2 4More AWD (LFP, 89,6 kWh)",
+      "years": {
+        "from": 2026,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 89.6,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "4More için Togg kapasite ve kimya yayımlamıyor. Uzun menzil paketi (4More aynı paketi kullanır) Haziran 2026'da LFP'ye geçti; 4More'un da geçtiği bu geçişten çıkarıldı (Mube Energy: 'tüm gama tek kimyada'). Doğrudan kaynak yok.",
+        "4More için Togg'un yayımladığı şarj süresi bulunamadı; eğri ölçeklenmeden üretildi.",
+        "Net kapasite yayımlanmadı; brüt × 0,93 tahmini kullanılıyor.",
+        "Haziran 2026'dan itibaren üretimde LFP; NMC stoku bitene kadar iki kimya birlikte teslim edilebilir. Ruhsat/servis kaydından kontrol edin."
+      ],
+      "sources": [
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arabalar.com.tr/togg/t10x",
+          "title": "Arabalar.com.tr – Togg T10X donanım (11 kW standart, 22 kW opsiyon)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://togg.com.tr/t10x",
+          "title": "Togg – T10X (Trugo: 180 kW DC, 22 kW AC şarj kapasitesi)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/price-list",
+          "title": "Togg – fiyat listesi (V1 Standart/Uzun, V2 Uzun, V2 4More; 15.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.tamindir.com/haber/togg-lfp-batarya-donemi_109961/",
+          "title": "Tamindir – uzun menzil LFP 89,6 kWh (18.06.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.mubeenergy.com/blog/togg-lfp-batarya-gecisi-artilari-eksileri/",
+          "title": "Mube Energy – NMC kullanan son sürümler de LFP'ye geçti (17.07.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://togg.com.tr/t10f",
+          "title": "Togg – T10F 4More",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "tesla-model-y-rwd-2025",
+      "make": "Tesla",
+      "model": "Model Y",
+      "variant": "Standart RWD (LFP)",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 60.0,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 175,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "EV Database 3362: 150 kW istasyonda 10–80 % 27 dk; 175 kW için 24 dk (3741) kullanıldı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3362/Tesla-Model-Y-RWD",
+          "title": "EV Database – Model Y RWD (Juniper) 60,0 kWh",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.ntv.com.tr/otomobil/tesla-turkiyede-vites-yukseltti-model-y-geri-dondu-iste-yeni-fiyatlar,D6HTKBImy0SLiSUYAmbUzg",
+          "title": "NTV – Model Y Türkiye: LFP 175 kW, NMC 250 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-database.org/car/3362/Tesla-Model-Y-RWD",
+          "title": "EV Database – AC 11 kW (3×16 A)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.tesla.com/tr_TR/modely",
+          "title": "Tesla Türkiye – Model Y (maks. 175 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://ev-database.org/car/3741/Tesla-Model-Y-RWD",
+          "title": "EV Database – Model Y RWD 175 kW, 10–80 % 24 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "tesla-model-y-long-rwd-2025",
+      "make": "Tesla",
+      "model": "Model Y",
+      "variant": "Uzun Menzil RWD",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 250,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite çelişkili: EV Database kayıtlarında 74,0 ve 77,0 kWh. 77,0 kullanıldı.",
+        "Tesla resmi %10–80 süresi yayımlamıyor; eğri şablondan, ölçeklenmeden üretildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3417/Tesla-Model-Y-Long-Range-RWD",
+          "title": "EV Database – Model Y Long Range RWD (Juniper)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.ntv.com.tr/otomobil/tesla-turkiyede-vites-yukseltti-model-y-geri-dondu-iste-yeni-fiyatlar,D6HTKBImy0SLiSUYAmbUzg",
+          "title": "NTV – NMC batarya 250 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-lectron.com/en-ca/blogs/blog/what-is-the-tesla-model-y-battery-capacity",
+          "title": "Lectron – tüm Model Y'lerde 11 kW OBC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.tesla.com/tr_TR/modely",
+          "title": "Tesla Türkiye – Model Y (maks. 250 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "tesla-model-3-rwd-2023",
+      "make": "Tesla",
+      "model": "Model 3",
+      "variant": "RWD (Highland, LFP)",
+      "years": {
+        "from": 2023,
+        "to": 2025
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 57.5,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 170,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Aynı araç için EV Database'in başka kaydı 57,0 kWh veriyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/1991/Tesla-Model-3-RWD",
+          "title": "EV Database – Model 3 RWD (Highland CATL LFP60)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-database.org/car/1991/Tesla-Model-3-RWD",
+          "title": "EV Database – 3×16 A 11 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://ev-database.org/car/1991/Tesla-Model-3-RWD",
+          "title": "EV Database – 170 kW, 10–80 % 24 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-atto-3-2023",
+      "make": "BYD",
+      "model": "Atto 3",
+      "variant": "Comfort/Design",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 60.48,
+        "usableKWh": 60.0,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 110,
+        "connector": "CCS2",
+        "time10to80Min": 35,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Kasım 2024 broşüründe %30–80 28 dk; Mayıs 2025 tablosunda %10–80 35 dk."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.bydauto.com.tr/storage/pdf/byd-atto-3-teknik-ozellikler-ve-donanim-tablosu-210525.pdf",
+          "title": "BYD Türkiye – Atto 3 teknik özellikler (21.05.2025)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/1782/BYD-ATTO-3",
+          "title": "EV Database – BYD ATTO 3 (60,0 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.bydauto.com.tr/storage/pdf/byd-atto-3-teknik-ozellikler-ve-donanim-tablosu-210525.pdf",
+          "title": "BYD Türkiye – 11 kW yerleşik şarj cihazı",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.bydauto.com.tr/storage/pdf/byd-atto-3-teknik-ozellikler-ve-donanim-tablosu-210525.pdf",
+          "title": "BYD Türkiye – maks. DC 110 kW, 10–80 % 35 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-dolphin-604-2024",
+      "make": "BYD",
+      "model": "Dolphin",
+      "variant": "60,4 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 60.4,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 403.2
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 110,
+        "connector": "CCS2",
+        "time10to80Min": 36,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-dolphin-teknik-ozellikler-ve-donanim-tablosu-01-02-26.pdf",
+          "title": "BYD Türkiye – Dolphin teknik özellikler (27.01.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.nominalV",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-dolphin-teknik-ozellikler-ve-donanim-tablosu-01-02-26.pdf",
+          "title": "BYD Türkiye – nominal gerilim 403,2 V",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-dolphin-teknik-ozellikler-ve-donanim-tablosu-01-02-26.pdf",
+          "title": "BYD Türkiye – 11 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-dolphin-teknik-ozellikler-ve-donanim-tablosu-01-02-26.pdf",
+          "title": "BYD Türkiye – 110 kW, 10–80 % 36 dk, 30–80 % 26 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-seal-rwd-design-2024",
+      "make": "BYD",
+      "model": "Seal",
+      "variant": "82,5 kWh RWD Design",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 82.56,
+        "usableKWh": 82.5,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 150,
+        "connector": "CCS2",
+        "time10to80Min": 37,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Bazı pazarlarda 7 kW AC; Türkiye tablosu 11 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-seal-teknik-ozellikler-ve-donanim-tablosu-23-01-26.pdf",
+          "title": "BYD Türkiye – Seal teknik özellikler (23.01.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3515/BYD-SEAL-825-kWh-RWD-Design",
+          "title": "EV Database – SEAL 82.5 kWh RWD Design",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-seal-teknik-ozellikler-ve-donanim-tablosu-23-01-26.pdf",
+          "title": "BYD Türkiye – 11 kW yerleşik şarj cihazı",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.bydauto.com.tr/storage/pdf/teknik/byd-seal-teknik-ozellikler-ve-donanim-tablosu-23-01-26.pdf",
+          "title": "BYD Türkiye – 150 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://ev-database.org/car/3515/BYD-SEAL-825-kWh-RWD-Design",
+          "title": "EV Database – 150 kW 10–80 % 37 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "renault-megane-etech-ev60-220hp-2022",
+      "make": "Renault",
+      "model": "Megane E-Tech",
+      "variant": "EV60 220 hp",
+      "years": {
+        "from": 2022,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 62.64,
+        "usableKWh": 60.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 22,
+        "phases": 3,
+        "maxCurrentA": 32,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 130,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye donanımında OBC gücü doğrulanamadı (bazı pazarlarda 7,4 kW 'standart şarj' sürümü var).",
+        "%10–80 süresi bulunamadı; eğri ölçeklenmeden üretildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.motor1.com/features/708225/renault-megane-e-tech-analysis/",
+          "title": "InsideEVs/Motor1 – Megane E-Tech analizi (net 60, brüt 62,64, NMC)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.renault.co.uk/electric-vehicles/megane-electric/electric-faq.html",
+          "title": "Renault UK – 22 kW şarj cihazı",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.renault.ie/electric-vehicles/megane-e-tech-electric/engine-specifications.html",
+          "title": "Renault IE – 60 kWh bataryada 130 kW",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "mg-mg4-51-comfort-2023",
+      "make": "MG",
+      "model": "MG4 Electric",
+      "variant": "51 kWh Comfort",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 51.0,
+        "usableKWh": 50.8,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 6.6,
+        "phases": 1,
+        "maxCurrentA": null,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 88,
+        "connector": "CCS2",
+        "time10to80Min": 37,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://aeva.asn.au/files/2370",
+          "title": "AEVA – MG4 teknik föy (51 kWh, 50,8 net, LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://aeva.asn.au/files/2370",
+          "title": "AEVA – AC 1 faz 6,6 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.mg-turkey.com/upi/file/mg-mg4-brosur.pdf",
+          "title": "MG Türkiye broşürü – Comfort 88 kW, 10–80 % 37 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mg-mg4-64-luxury-2023",
+      "make": "MG",
+      "model": "MG4 Electric",
+      "variant": "64 kWh Luxury",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 64.0,
+        "usableKWh": 61.7,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 6.6,
+        "phases": 1,
+        "maxCurrentA": null,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 140,
+        "connector": "CCS2",
+        "time10to80Min": 26,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Arabam.com lansman haberi Luxury için 28 dk veriyor; broşür 26 dk.",
+        "Türkiye broşüründe Luxury'nin batarya boyutu net değil."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://aeva.asn.au/files/2370",
+          "title": "AEVA – MG4 teknik föy (64 kWh, 61,7 net, NCM)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://aeva.asn.au/files/2370",
+          "title": "AEVA – AC 1 faz 6,6 kW (77 kWh dışı)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://shiftdelete.net/?p=1084661",
+          "title": "ShiftDelete – MG4 64 kWh 140 kW, 26 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.mg-turkey.com/upi/file/mg-mg4-brosur.pdf",
+          "title": "MG Türkiye broşürü – Luxury 140 kW, 10–80 % 26 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "hyundai-kona-electric-65-2023",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "variant": "65,4 kWh Uzun Menzil",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 68.5,
+        "usableKWh": 65.4,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 400,
+        "nominalV": 398.5
+      },
+      "ac": {
+        "maxKW": 10.5,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 105,
+        "connector": "CCS2",
+        "time10to80Min": 41,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Maks. DC için kaynaklar 101 ve 105 kW veriyor.",
+        "Hyundai Türkiye sayfasındaki 10,5 kW OBC değeri standart menzil sürümü için yazılmış olabilir."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/1830/Hyundai-Kona-Electric-65-kWh",
+          "title": "EV Database – Kona Electric 65 kWh (65,4 net, 68,5 brüt, 400 V)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.nominalV",
+          "url": "https://www.evspecifications.com/en/model/b8c6373",
+          "title": "EV Specifications – 398,5 V",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.hyundai.com/tr/tr/modeller/kona-elektrik/performans.html",
+          "title": "Hyundai Türkiye – 10,5 kW entegre şarj cihazı",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/hyundai/kona-electric-1830",
+          "title": "Fleet News – maks. 105 kW DC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.hyundai.com/eu/models/kona-electric/performance.html",
+          "title": "Hyundai EU – uzun menzil 10–80 % 41 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hyundai-ioniq-5-84-rwd-2024",
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "variant": "84 kWh Uzun Menzil",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 84.0,
+        "usableKWh": 80.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 260,
+        "connector": "CCS2",
+        "time10to80Min": 18,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda yükseltici üzerinden şarj olur, güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Kimya kaynaklarda açıkça yok (unknown); eğri NMC şablonuyla."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.hyundai.com/tr/tr/modeller/ioniq5.html",
+          "title": "Hyundai Türkiye – IONIQ 5 (63 / 84 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/2237/Hyundai-IONIQ-5-84-kWh-AWD",
+          "title": "EV Database – IONIQ 5 84 kWh (80,0 net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-database.org/car/2237/Hyundai-IONIQ-5-84-kWh-AWD",
+          "title": "EV Database – 3×16 A 11 kW, OBC sınırlı",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://ev-database.org/car/2237/Hyundai-IONIQ-5-84-kWh-AWD",
+          "title": "EV Database – Hyundai beyanı 260 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.hyundai.com/eu/about-hyundai/electrification/everyday-e-mobility/charging-times.html",
+          "title": "Hyundai EU – 84 kWh 10–80 % 18 dk (350 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.notes400V",
+          "url": "https://insideevs.com/news/457967/hyundai-egmp-400-800v-dc-chargers-efficiency/",
+          "title": "InsideEVs – E-GMP 400/800 V",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hyundai-ioniq-5-63-rwd-2024",
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "variant": "63 kWh Standart Menzil",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 63.0,
+        "usableKWh": 60.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 195,
+        "connector": "CCS2",
+        "time10to80Min": 18,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda yükseltici üzerinden şarj olur, güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Maks. DC çelişkili: 195 kW (EV Database, Fleet News), 180 kW (ArenaEV).",
+        "Kimya kaynaklarda açıkça yok (unknown); eğri NMC şablonuyla."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.hyundai.com/tr/tr/modeller/ioniq5.html",
+          "title": "Hyundai Türkiye – IONIQ 5 (63 / 84 kWh, 800 V)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/2235/Hyundai-IONIQ-5-63-kWh-RWD",
+          "title": "EV Database – IONIQ 5 63 kWh RWD (60,0 net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-database.org/car/2235/Hyundai-IONIQ-5-63-kWh-RWD",
+          "title": "EV Database – 3×16 A 11 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/hyundai/ioniq-5-2235",
+          "title": "Fleet News – IONIQ 5 63 kWh maks. 195 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.hyundai.com/eu/en/electrification/owning-an-electric-vehicle/reasons-why/charging/public-charging.html",
+          "title": "Hyundai EU – 63 kWh 10–80 % ~18 dk (350 kW), 58 dk (50 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.notes400V",
+          "url": "https://insideevs.com/news/457967/hyundai-egmp-400-800v-dc-chargers-efficiency/",
+          "title": "InsideEVs – E-GMP 400/800 V",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "kia-ev6-84-rwd-2024",
+      "make": "Kia",
+      "model": "EV6",
+      "variant": "84 kWh RWD",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 84.0,
+        "usableKWh": 80.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 240,
+        "connector": "CCS2",
+        "time10to80Min": 18,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Maks. DC çelişkili: 240 kW (Automoblog), Kia UK tablosunda 277 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://kia.com/uk/new-cars/ev6/specification",
+          "title": "Kia UK – EV6 teknik özellikler (84,0 kWh, 11 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://fleetnews.co.uk/electric-fleet/electric-car-and-van-data/kia/ev6-3079",
+          "title": "Fleet News – EV6 (80 kWh kullanılabilir)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.architectureV",
+          "url": "https://www.automoblog.com/2025-kia-ev6/",
+          "title": "Automoblog – 2025 EV6 800 V, 240 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.automoblog.com/2025-kia-ev6/",
+          "title": "Automoblog – 84 kWh 240 kW DC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.kia.com/ie/new-cars/ev6/specifications/",
+          "title": "Kia IE – 10–80 % 18 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "kia-ev3-81-2024",
+      "make": "Kia",
+      "model": "EV3",
+      "variant": "81,4 kWh Uzun Menzil",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 81.4,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 128,
+        "connector": "CCS2",
+        "time10to80Min": 31,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite bulunamadı; × 0,93 tahmini.",
+        "Kia tablosunda güç birimi 'kWh' yazılmış (128 kW olmalı)."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.kia.com/uk/new-cars/ev3/specification/",
+          "title": "Kia UK – EV3 teknik özellikler (58,3 / 81,4 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.kia.com/uk/new-cars/ev3/specification/",
+          "title": "Kia UK – 16 A (11 kW) AC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.kia.com/uk/new-cars/ev3/specification/",
+          "title": "Kia UK – 128 kW, 10–80 % 31 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "vw-id4-pro-77-2024",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "variant": "Pro 77 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 175,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Eski model yılları 135 kW; MY27 için EV Database 165 kW / 29 dk."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.volkswagen-newsroom.com/en/volkswagen-id4-pro-4motion-15130/charging-on-the-move-and-at-home-15134",
+          "title": "VW Newsroom – net 77 kWh, AC 11 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.volkswagen-newsroom.com/en/volkswagen-id4-pro-4motion-15130/charging-on-the-move-and-at-home-15134",
+          "title": "VW Newsroom – 11 kW AC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/volkswagen/id4-3250",
+          "title": "Fleet News – ID.4 Pro 175 kW, 28 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "skoda-elroq-85-2025",
+      "make": "Skoda",
+      "model": "Elroq",
+      "variant": "85",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 82.0,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 135,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Maks. DC çelişkili: Škoda basın kiti 135 kW, EV Database 175 kW. Resmi değer esas alındı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-elroq-press-kit/batteries-and-powertrains-long-range-and-reduced-charging-times-for-an-even-better-customer-experience/",
+          "title": "Škoda Storyboard – Elroq 82/77 kWh, 10–80 % 28 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-elroq-press-kit/batteries-and-powertrains-long-range-and-reduced-charging-times-for-an-even-better-customer-experience/",
+          "title": "Škoda Storyboard – 85: 135 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.arenaev.com/skoda_elroq_85_2024-specs-699.php",
+          "title": "ArenaEV – Elroq 85 AC 11 kW",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "peugeot-e-2008-54-2023",
+      "make": "Peugeot",
+      "model": "e-2008",
+      "variant": "54 kWh",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 54.0,
+        "usableKWh": 51.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 7.4,
+        "phases": 1,
+        "maxCurrentA": 32,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 100,
+        "connector": "CCS2",
+        "time10to80Min": 30,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye donanımı için OBC gücü doğrulanamadı; bazı pazarlarda 11 kW 3 faz opsiyon olabilir.",
+        "Net kapasite: 51,0 (Automobile Propre) / 50,8 (EV Database)."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.automobile-propre.com/voitures/peugeot-2008-electrique-2023/fiche-technique",
+          "title": "Automobile Propre – 54 kWh brüt / 51 kWh net",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://vision-mobility.de/elektroauto/kleinwagen/peugeot-e-2008-54-kwh-voll-elektrisch-40700-euro-reichweite-300-km-156-ps-bestellbar-284159.html",
+          "title": "Vision Mobility – 7,4 kW AC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.ayvens.com/en-se/featured-vehicles/peugeot-e-2008-leasing-prices-and-specifications/",
+          "title": "Ayvens – 10–80 % 30 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://ev-database.org/car/1947/Peugeot-e-2008-54-kwh",
+          "title": "EV Database – e-2008 54 kWh (50,8 net, 100 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "bmw-ix1-edrive20-2023",
+      "make": "BMW",
+      "model": "iX1",
+      "variant": "eDrive20",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 66.5,
+        "usableKWh": 64.8,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 130,
+        "connector": "CCS2",
+        "time10to80Min": 29,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "22 kW AC'nin ücretli opsiyon olduğu ayrıca doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.motor1.com/features/715229/bmw-ix1-analysis/",
+          "title": "InsideEVs/Motor1 – iX1 (64,8 net / 66,5 brüt)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0433958EN",
+          "title": "BMW Group basın – 11 kW AC standart",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://www.bmw.ie/en/all-models/bmw-i/ix1/bmw-ix1-technical-data.html",
+          "title": "BMW IE – AC 11 / 22 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://ev-database.org/car/1996/BMW-iX1-eDrive20",
+          "title": "EV Database – 130 kW, 10–80 % 29 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bmw-i4-edrive40-2024",
+      "make": "BMW",
+      "model": "i4",
+      "variant": "eDrive40 Gran Coupé",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 83.9,
+        "usableKWh": 81.1,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 205,
+        "connector": "CCS2",
+        "time10to80Min": 30,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite: 81,1 (ADAC, BMW) / 81,3 (EV Database).",
+        "10–80 % süresi resmi BMW sayfasından okunamadı; EV Database'teki üretici beyanı kullanıldı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04-facelift/340344/",
+          "title": "ADAC Autokatalog – i4 eDrive40 (ab 07/25): 83,9 brüt / 81,1 net",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.bmw.ie/en/all-models/bmw-i/i4/i4-gran-coupe-2024-g26bev-technical-data.html",
+          "title": "BMW IE – i4 teknik veriler: AC/DC 11/205 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.bmw.ie/en/all-models/bmw-i/i4/i4-gran-coupe-2024-g26bev-technical-data.html",
+          "title": "BMW IE – maks. DC 205 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://ev-database.org/car/3205/BMW-i4-eDrive40",
+          "title": "EV Database – BMW beyanı 10–80 % 30 dk (81,3 net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "marketTR",
+          "url": "https://www.bmw.com.tr/tr/elektrikli-otomobiller.html",
+          "title": "BMW Türkiye – elektrikli modeller (i4 eDrive40)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bmw-i5-edrive40-2024",
+      "make": "BMW",
+      "model": "i5",
+      "variant": "eDrive40 Sedan",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 81.2,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 205,
+        "connector": "CCS2",
+        "time10to80Min": 30,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "22 kW AC seçeneği doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3112/BMW-i5-eDrive40-Sedan",
+          "title": "EV Database – i5 eDrive40 Sedan (81,2 net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.bmw.ie/en/all-models/bmw-i/i5/bmw-i5-technical-data.html",
+          "title": "BMW IE – i5 maks. AC 11 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bmw.co.id/en/all-models/bmw-i/i5/bmw-i5-technical-data.html",
+          "title": "BMW ID – i5 eDrive40 maks. DC 205 kW, 10–80 % 30 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "marketTR",
+          "url": "https://www.bmw.com.tr/tr/elektrikli-otomobiller.html",
+          "title": "BMW Türkiye – elektrikli modeller (i5 eDrive40)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bmw-ix2-edrive20-2024",
+      "make": "BMW",
+      "model": "iX2",
+      "variant": "eDrive20",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 64.8,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 130,
+        "connector": "CCS2",
+        "time10to80Min": 29,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite model yılına göre değişiyor: 64,7 (EV Database MY23–25), 65,2 (MY26).",
+        "BMW sayfası değeri 'batarya kapasitesi' olarak veriyor; iX1 ile aynı batarya (net 64,8)."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.bmw.com.au/en/models/bmw-i/bmw-ix2-technical-data.html",
+          "title": "BMW AU – iX2 eDrive20 batarya 64,8 kWh, maks. DC 130 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.bmw.co.uk/en/all-models/i-series/ix2/bmw-ix2-technical-data.html",
+          "title": "BMW UK – iX2 maks. AC 11 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.bmw.com.au/en/models/bmw-i/bmw-ix2-technical-data.html",
+          "title": "BMW AU – maks. DC 130 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.bmw.co.nz/en/all-models/bmw-i/ix2/bmw-ix2-technical-data.html",
+          "title": "BMW NZ – iX2 eDrive20 10–80 % 29 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "marketTR",
+          "url": "https://www.bmw.com.tr/tr/all-models/i-series/ix2/bmw-ix2-genel-bakis.html",
+          "title": "BMW Türkiye – iX2",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bmw-ix-xdrive45-2025",
+      "make": "BMW",
+      "model": "iX",
+      "variant": "xDrive45",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 94.8,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 175,
+        "connector": "CCS2",
+        "time10to80Min": 34,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BMW UK teknik verisi de 94,8 kWh, 175 kW ve 34 dk veriyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3109/BMW-iX-xDrive45",
+          "title": "EV Database – iX xDrive45 (94,8 net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.press.bmwgroup.com/asia/article/attachment/T0447880EN/627744",
+          "title": "BMW Group basın (01/2025) – AC 11 kW (opsiyon 22 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://www.press.bmwgroup.com/asia/article/attachment/T0447880EN/627744",
+          "title": "BMW Group basın – 22 kW AC opsiyon",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.press.bmwgroup.com/asia/article/attachment/T0447880EN/627744",
+          "title": "BMW Group basın – 175 kW, 10–80 % 34 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "marketTR",
+          "url": "https://www.bmw.com.tr/tr/all-models/i-series/ix/bmw-ix.html",
+          "title": "BMW Türkiye – iX",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bmw-ix3-50-xdrive-2025",
+      "make": "BMW",
+      "model": "iX3",
+      "variant": "50 xDrive (Neue Klasse)",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 108.7,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "22 kW OBC paketi",
+            "maxKW": 22,
+            "phases": 3,
+            "maxCurrentA": 32
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 400,
+        "connector": "CCS2",
+        "time10to80Min": 21,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Bazı basın kaynakları 800 V istasyonda 300 kW yazıyor; BMW resmi değeri 400 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://newsroom.bmwgroup.com/global/the-start-of-a-new-era-the-new-bmw-ix3",
+          "title": "BMW Group Newsroom – yeni iX3: kullanılabilir 108,7 kWh",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://newsroom.bmwgroup.com/global/the-start-of-a-new-era-the-new-bmw-ix3",
+          "title": "BMW Group Newsroom – AC 11 kW standart, 22 kW opsiyon",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://newsroom.bmwgroup.com/global/the-start-of-a-new-era-the-new-bmw-ix3",
+          "title": "BMW Group Newsroom – maks. 400 kW (800 V), 10–80 % 21 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "marketTR",
+          "url": "https://www.bmw.com.tr/tr/all-models/x-serisi/ix3/bmw-ix3.html",
+          "title": "BMW Türkiye – iX3",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "byd-seal-u-ev-87-2024",
+      "make": "BYD",
+      "model": "SEAL U",
+      "variant": "EV 87 kWh Design",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 87.0,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 512
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 140,
+        "connector": "CCS2",
+        "time10to80Min": 43,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-u-ev-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – SEAL U teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-u-ev-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-u-ev-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-u-ev-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 140 kW, %10–80 43 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-atto-2-45-2025",
+      "make": "BYD",
+      "model": "ATTO 2",
+      "variant": "45,1 kWh",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 45.1,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 65,
+        "connector": "CCS2",
+        "time10to80Min": 37,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-atto-2-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – ATTO 2 teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-atto-2-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-atto-2-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-atto-2-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 65 kW, %10–80 37 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-sealion-7-rwd-2025",
+      "make": "BYD",
+      "model": "SEALION 7",
+      "variant": "160 kW Design (71,8 kWh)",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 71.8,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 422.4
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 180,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor.",
+        "Model sayfası 150 kW yazıyor; 01.12.2026 tarihli teknik tablo 180 kW. Tablo esas alındı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – SEALION 7 teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 180 kW, %10–80 24 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-sealion-7-awd-2025",
+      "make": "BYD",
+      "model": "SEALION 7",
+      "variant": "390 kW AWD Excellence (91,3 kWh)",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 91.3,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 537.6
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 230,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – SEALION 7 teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-sealion-7-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 230 kW, %10–80 24 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-seal-design-61-2026",
+      "make": "BYD",
+      "model": "Seal",
+      "variant": "160 kW Design (61,4 kWh)",
+      "years": {
+        "from": 2026,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 61.4,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 409.6
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 110,
+        "connector": "CCS2",
+        "time10to80Min": 37,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – Seal teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 110 kW, %10–80 37 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-seal-awd-excellence-2024",
+      "make": "BYD",
+      "model": "Seal",
+      "variant": "390 kW AWD Excellence (82,5 kWh)",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 82.5,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 550.4
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 150,
+        "connector": "CCS2",
+        "time10to80Min": 37,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – Seal teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-seal-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 150 kW, %10–80 37 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-han-awd-2024",
+      "make": "BYD",
+      "model": "HAN",
+      "variant": "AWD Executive",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 85.4,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 569.6
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 155,
+        "connector": "CCS2",
+        "time10to80Min": 40,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-han-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – HAN teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-han-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-han-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-han-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 155 kW, %10–80 40 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "byd-tang-awd-2024",
+      "make": "BYD",
+      "model": "TANG",
+      "variant": "Flagship AWD",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 108.8,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": 640
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 170,
+        "connector": "CCS2",
+        "time10to80Min": 46,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "BYD'nin verdiği batarya kapasitesi net kabul edildi (Atto 3 ve Seal'de bağımsız net değerle örtüşüyor); brüt değer yayımlanmıyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-tang-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Türkiye – TANG teknik özellikler (01.12.2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-tang-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "BYD Blade Batarya (LFP)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-tang-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "11 kW yerleşik şarj cihazı, 3 fazlı Mod 3 kablo",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://bydauto.mncdn.com/storage/pdf/teknik-brosur/byd-tang-teknik-ozellikler-ve-donanim-tablosu-02-12-26.pdf",
+          "title": "Maks. DC 170 kW, %10–80 46 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hyundai-kona-electric-48-2023",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "variant": "48,6 kWh Standart Menzil",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 48.6,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 10.5,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 101,
+        "connector": "CCS2",
+        "time10to80Min": 38,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.hyundai.com/tr/tr/modeller/kona-elektrik/performans.html",
+          "title": "Hyundai Türkiye – Kona Elektrik performans (48,6 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.hyundai.com/tr/tr/modeller/kona-elektrik/performans.html",
+          "title": "Hyundai Türkiye – 10,5 kW entegre şarj cihazı",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.hyundai.com/tr/tr/modeller/kona-elektrik/performans.html",
+          "title": "Hyundai Türkiye – 101 kW, %10–80 38 dk (100 kW istasyon)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hyundai-inster-42-2025",
+      "make": "Hyundai",
+      "model": "INSTER",
+      "variant": "42 kWh",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 42.0,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 10.5,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 73,
+        "connector": "CCS2",
+        "time10to80Min": 30,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi.",
+        "Maks. DC kaynaklar arasında farklı (73/85 kW teknik kılavuz, 120 kW Avustralya föyü).",
+        "Hyundai pazarlama metinleri 11 kW AC diyor; teknik kılavuz 10,5 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.hyundai.com/tr/tr/modeller/inster.html",
+          "title": "Hyundai Türkiye – INSTER (42 / 49 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/INSTER_Tech_and_Spec_Guidepdf",
+          "title": "Hyundai INSTER Tech and Spec Guide – OBC 10,5 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/INSTER_Tech_and_Spec_Guidepdf",
+          "title": "Hyundai INSTER Tech and Spec Guide – maks. DC 73 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.hyundai.com/tr/tr/modeller/inster/ozellikler.html",
+          "title": "Hyundai Türkiye – %10–80 yaklaşık 30 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "hyundai-inster-49-2025",
+      "make": "Hyundai",
+      "model": "INSTER",
+      "variant": "49 kWh",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 49.0,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 10.5,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 85,
+        "connector": "CCS2",
+        "time10to80Min": 30,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi.",
+        "Maks. DC kaynaklar arasında farklı (73/85 kW teknik kılavuz, 120 kW Avustralya föyü).",
+        "Hyundai pazarlama metinleri 11 kW AC diyor; teknik kılavuz 10,5 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.hyundai.com/tr/tr/modeller/inster.html",
+          "title": "Hyundai Türkiye – INSTER (42 / 49 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/INSTER_Tech_and_Spec_Guidepdf",
+          "title": "Hyundai INSTER Tech and Spec Guide – OBC 10,5 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/INSTER_Tech_and_Spec_Guidepdf",
+          "title": "Hyundai INSTER Tech and Spec Guide – maks. DC 85 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.hyundai.com/tr/tr/modeller/inster/ozellikler.html",
+          "title": "Hyundai Türkiye – %10–80 yaklaşık 30 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "kia-ev3-58-2024",
+      "make": "Kia",
+      "model": "EV3",
+      "variant": "58,3 kWh Standart Menzil",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 58.3,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": 400,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 101,
+        "connector": "CCS2",
+        "time10to80Min": 29,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.kia.com/tr/modeller/ev3/teknik-ozellikler.html",
+          "title": "Kia Türkiye – EV3 teknik özellikler",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.architectureV",
+          "url": "https://www.kia.com/tr/modeller/ev3/teknik-ozellikler.html",
+          "title": "Kia Türkiye – şarj altyapısı 400 V",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.kia.com/tr/modeller/ev3/teknik-ozellikler.html",
+          "title": "Kia Türkiye – AC 11 kW (3 faz)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.kia.com/tr/modeller/ev3/teknik-ozellikler.html",
+          "title": "Kia Türkiye – maks. şarj gücü 101 kW, %10–80 29 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "kia-ev6-63-rwd-2024",
+      "make": "Kia",
+      "model": "EV6",
+      "variant": "63 kWh RWD",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 63.0,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 195,
+        "connector": "CCS2",
+        "time10to80Min": 18,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.kia.com/tr/modeller/ev6/teknik-ozellikler.html",
+          "title": "Kia Türkiye – EV6 teknik özellikler",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.architectureV",
+          "url": "https://www.kia.com/tr/modeller/ev6/teknik-ozellikler.html",
+          "title": "Kia Türkiye – şarj altyapısı 800 V",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.kia.com/tr/modeller/ev6/teknik-ozellikler.html",
+          "title": "Kia Türkiye – AC 11 kW (3 faz)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.kia.com/tr/modeller/ev6/teknik-ozellikler.html",
+          "title": "Kia Türkiye – maks. şarj gücü 195 kW, %10–80 18 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "kia-ev9-99-2024",
+      "make": "Kia",
+      "model": "EV9",
+      "variant": "99,8 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 99.8,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 210,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.kia.com/tr/modeller/ev9/teknik-ozellikler.html",
+          "title": "Kia Türkiye – EV9 teknik özellikler",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.architectureV",
+          "url": "https://www.kia.com/tr/modeller/ev9/teknik-ozellikler.html",
+          "title": "Kia Türkiye – şarj altyapısı 800 V",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.kia.com/tr/modeller/ev9/teknik-ozellikler.html",
+          "title": "Kia Türkiye – AC 11 kW (3 faz)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.kia.com/tr/modeller/ev9/teknik-ozellikler.html",
+          "title": "Kia Türkiye – maks. şarj gücü 210 kW, %10–80 24 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mini-countryman-e-2024",
+      "make": "MINI",
+      "model": "Countryman",
+      "variant": "E",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 66.5,
+        "usableKWh": 64.6,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 130,
+        "connector": "CCS2",
+        "time10to80Min": 29,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Bağımsız test (EV Database) 128 kW tepe ve 33 dk ölçüyor; üretici değeri kullanıldı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0448240EN/technical-specifications-of-the-mini-countryman-electric-valid-from-03/2024",
+          "title": "BMW Group – MINI Countryman Electric teknik veriler (03/2024): 66,5 / 64,6 kWh",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0448240EN/technical-specifications-of-the-mini-countryman-electric-valid-from-03/2024",
+          "title": "BMW Group – maks. AC 11 kW (3 faz)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0448240EN/technical-specifications-of-the-mini-countryman-electric-valid-from-03/2024",
+          "title": "BMW Group – maks. DC 130 kW, %10–80 29 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mini-countryman-se-all4-2024",
+      "make": "MINI",
+      "model": "Countryman",
+      "variant": "SE ALL4",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 66.5,
+        "usableKWh": 64.6,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 130,
+        "connector": "CCS2",
+        "time10to80Min": 29,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Bağımsız test (EV Database) 128 kW tepe ve 33 dk ölçüyor; üretici değeri kullanıldı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0448240EN/technical-specifications-of-the-mini-countryman-electric-valid-from-03/2024",
+          "title": "BMW Group – MINI Countryman Electric teknik veriler (03/2024): 66,5 / 64,6 kWh",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0448240EN/technical-specifications-of-the-mini-countryman-electric-valid-from-03/2024",
+          "title": "BMW Group – maks. AC 11 kW (3 faz)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0448240EN/technical-specifications-of-the-mini-countryman-electric-valid-from-03/2024",
+          "title": "BMW Group – maks. DC 130 kW, %10–80 29 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "kgm-torres-evx-2024",
+      "make": "KGM",
+      "model": "Torres EVX",
+      "variant": "73,4 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 73.4,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 120,
+        "connector": "CCS2",
+        "time10to80Min": 37,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Üretici yalnız batarya kapasitesini veriyor (brüt/net belirtilmemiş); net değer brüt × 0,93 olarak tahmin edildi.",
+        "Maks. DC çelişkili: Fastned/EVKX 120 kW, Zecar (Avustralya) 130 kW. 37 dk süresi 130 kW değeriyle birlikte veriliyor."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://insideevs.com/news/660819/kg-mobility-ssangyong-torres-evx-specs/",
+          "title": "InsideEVs – Torres EVX 73,4 kWh LFP (BYD)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/kgm/torres-evx-2189",
+          "title": "Fleet News – 11 kW AC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://fastnedcharging.com/en/brands-overview/kgm",
+          "title": "Fastned – Torres EVX maks. 120 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://zecar.com/electric-vehicles/kgm/torres-evx/2026/base",
+          "title": "Zecar – %10–80 37 dk (130 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "opel-frontera-electric-44-2025",
+      "make": "Opel",
+      "model": "Frontera Electric",
+      "variant": "44 kWh",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 44.0,
+        "usableKWh": 43.8,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 7.4,
+        "phases": 1,
+        "maxCurrentA": 32,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "11 kW 3 faz OBC",
+            "maxKW": 11,
+            "phases": 3,
+            "maxCurrentA": 16
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 100,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 26,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "AC şarj cihazı çelişkili: bazı kaynaklar 7,4 kW 1 faz standart / 11 kW opsiyon, bazıları 11 kW standart. Türkiye donanımı doğrulanamadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/2238/Opel-Frontera-Electric-44-kWh",
+          "title": "EV Database – Frontera Electric 44 kWh (43,8 net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://evkx.net/models/opel/frontera/frontera/",
+          "title": "EVKX – 7,4 kW standart",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://www.ludego.com/produkt/opel-frontera-gs-54kwh/",
+          "title": "Ludego – 11 kW 3 faz (bazı pazarlarda standart)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.ludego.com/produkt/opel-frontera-gs-54kwh/",
+          "title": "Ludego – 100 kW, %20–80 ≈26 dk (44 kWh)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "opel-frontera-electric-54-2025",
+      "make": "Opel",
+      "model": "Frontera Electric",
+      "variant": "54 kWh Uzun Menzil",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 54.0,
+        "usableKWh": 53.5,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 7.4,
+        "phases": 1,
+        "maxCurrentA": 32,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "11 kW 3 faz OBC",
+            "maxKW": 11,
+            "phases": 3,
+            "maxCurrentA": 16
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 100,
+        "connector": "CCS2",
+        "time10to80Min": 34,
+        "time20to80Min": 28,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "AC şarj cihazı çelişkili; Türkiye donanımı doğrulanamadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3229/Opel-Frontera-Electric-54-kWh",
+          "title": "EV Database – Frontera Electric 54 kWh (53,5 net, 100 kW, 10–80 % 34 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://evkx.net/models/opel/frontera/frontera/",
+          "title": "EVKX – 7,4 kW standart",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.options",
+          "url": "https://www.ludego.com/produkt/opel-frontera-gs-54kwh/",
+          "title": "Ludego – 11 kW 3 faz",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time20to80Min",
+          "url": "https://www.ludego.com/produkt/opel-frontera-gs-54kwh/",
+          "title": "Ludego – %20–80 ≈28 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "citroen-e-c3-44-2024",
+      "make": "Citroën",
+      "model": "ë-C3",
+      "variant": "44 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 44.0,
+        "usableKWh": 43.8,
+        "usableIsEstimated": false,
+        "chemistry": "LFP",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 7.4,
+        "phases": 1,
+        "maxCurrentA": 32,
+        "taperStartSoC": null,
+        "options": [
+          {
+            "name": "11 kW 3 faz OBC",
+            "maxKW": 11,
+            "phases": 3,
+            "maxCurrentA": 16
+          }
+        ]
+      },
+      "dc": {
+        "maxKW": 100,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 26,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Maks. DC: Citroën 100 kW, EV Database 97 kW.",
+        "AC: 7,4 kW 1 faz standart, 11 kW 3 faz opsiyon; Türkiye donanımı doğrulanamadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/2039/Citroen-e-C3-Standard-Range-44-kWh",
+          "title": "EV Database – ë-C3 44 kWh (43,8 net, LFP, 7,4 / 11 kW AC; Citroën: 20–80 % 26 dk, 100 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "peugeot-e-3008-73-2024",
+      "make": "Peugeot",
+      "model": "e-3008",
+      "variant": "73 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 73.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": 400,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 160,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": 30,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/2003/Peugeot-e-3008-73-kWh",
+          "title": "EV Database – e-3008 73 kWh (73,0 net, NMC, 11 kW AC; Peugeot: 160 kW, 20–80 % 30 dk)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "tesla-model-y-long-awd-2025",
+      "make": "Tesla",
+      "model": "Model Y",
+      "variant": "Uzun Menzil AWD",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 75.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 250,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite çelişkili: 75,0 (EV Database), 78,4 (sızan sertifika, Notebookcheck), 79 kWh (auto-data).",
+        "Tesla %10–80 süresi yayımlamıyor; eğri ölçeklenmeden üretildi."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/uk/car/3104/Tesla-Model-Y-Long-Range-AWD",
+          "title": "EV Database – Model Y Long Range AWD (Juniper) 78,1 / 75,0 kWh",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://www.ntv.com.tr/otomobil/tesla-turkiyede-vites-yukseltti-model-y-geri-dondu-iste-yeni-fiyatlar,D6HTKBImy0SLiSUYAmbUzg",
+          "title": "NTV – NMC batarya 250 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-lectron.com/en-ca/blogs/blog/what-is-the-tesla-model-y-battery-capacity",
+          "title": "Lectron – tüm Model Y'lerde 11 kW OBC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.tesla.com/en_ae/modely",
+          "title": "Tesla – Model Y (maks. 250 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "tesla-model-3-long-awd-2023",
+      "make": "Tesla",
+      "model": "Model 3",
+      "variant": "Uzun Menzil AWD (Highland)",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 75.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 250,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Ekim 2025 sonrası üretimde EV Database 79,0 kWh veriyor.",
+        "Tesla %10–80 süresi yayımlamıyor; eğri ölçeklenmeden üretildi.",
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/1992/Tesla-Model-3-Long-Range-AWD",
+          "title": "EV Database – Model 3 LR AWD Highland (75,0 net; 3×16 A 11 kW)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.tesla.com/en_SA/model3",
+          "title": "Tesla – Model 3 (maks. 250 kW)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "volvo-ex30-single-51-2024",
+      "make": "Volvo",
+      "model": "EX30",
+      "variant": "Single Motor (51 kWh)",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 51.0,
+        "usableKWh": null,
+        "usableIsEstimated": true,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 134,
+        "connector": "CCS2",
+        "time10to80Min": 26,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Net kapasite bulunamadı; × 0,93 tahmini.",
+        "Volvo sayfası süreyi '150 kW DC' istasyon için veriyor; araç tepe gücü 134 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.volvocars.com/en-sa/cars/ex30-electric/specifications/",
+          "title": "Volvo – EX30 teknik özellikler (51 kWh, 10–80 % 26 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/volvo/ex30-1909",
+          "title": "Fleet News – 11 kW AC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://ev-database.org/car/1909/Volvo-EX30-Single-Motor",
+          "title": "EV Database – Volvo beyanı 134 kW, 10–80 % 26 dk",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "volvo-ex30-er-69-2024",
+      "make": "Volvo",
+      "model": "EX30",
+      "variant": "Extended Range / Twin Motor (69 kWh)",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 69.0,
+        "usableKWh": 65.0,
+        "usableIsEstimated": false,
+        "chemistry": "NMC",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 153,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Volvo global sayfası 175 kW yazıyor; ABD föyü ve EV Database 153 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://azure-eu-assets.contentstack.com/v3/assets/blt84e01a6904dbd2e8/bltabfc9bf2018f6e53/697cce23b7bf4da7e940577c/EX30_Single_Motor_Extended_Range_US.pdf",
+          "title": "Volvo US – EX30 Single Motor ER teknik föy (69 / 65 kWh, 153 kW, 28 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.chemistry",
+          "url": "https://zecar.com/compare/electric-vehicles/volvo/ex30/single-motor-extended",
+          "title": "Zecar – 69 kWh NMC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://fleetnews.co.uk/electric-fleet/electric-car-and-van-data/volvo/ex30-1910",
+          "title": "Fleet News – 11 kW AC",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "volvo-ex40-er-82-2025",
+      "make": "Volvo",
+      "model": "EX40",
+      "variant": "Single Motor Extended Range (82 kWh)",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 82.0,
+        "usableKWh": 79.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 200,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "ArenaEV 175 kW veriyor; Volvo ve Zecar 200 kW."
+      ],
+      "sources": [
+        {
+          "field": "battery.grossKWh",
+          "url": "https://www.volvocars.com/intl/cars/ex40-electric/specifications/",
+          "title": "Volvo – EX40 teknik özellikler (82 kWh, DC 200 kW'ta 10–80 % 28 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "battery.usableKWh",
+          "url": "https://zecar.com/compare/electric-vehicles/volvo/ex40/ultra-single-motor-extended-range",
+          "title": "Zecar – 79 kWh net, 200 kW, 11 kW AC",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mercedes-eqb-250plus-2023",
+      "make": "Mercedes-Benz",
+      "model": "EQB",
+      "variant": "250+",
+      "years": {
+        "from": 2023,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 73.9,
+        "usableKWh": 70.5,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 100,
+        "connector": "CCS2",
+        "time10to80Min": 35,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/1988/Mercedes-Benz-EQB-250plus",
+          "title": "EV Database – EQB 250+ (73,9 / 70,5 kWh; Mercedes beyanı 100 kW, 10–80 % 35 dk; 11 kW AC)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mercedes-cla-250plus-2025",
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "variant": "250+ EQ Technology",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 85.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 320,
+        "connector": "CCS2",
+        "time10to80Min": 22,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda güç düşebilir."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://ev-database.org/car/3139/Mercedes-Benz-CLA-250plus",
+          "title": "EV Database – CLA 250+ (85 kWh net, 800 V, 320 kW, 10–80 % 22 dk)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.electrive.com/2025/03/13/world-premiere-of-the-mercedes-cla-the-one-litre-car-enters-the-electric-age/",
+          "title": "electrive – CLA lansmanı (11 kW AC, 320 kW DC)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "skoda-elroq-60-2025",
+      "make": "Skoda",
+      "model": "Elroq",
+      "variant": "60",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 63.0,
+        "usableKWh": 59.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 165,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Škoda Türkiye sayfası '61 kWh LFP' ve '%10–80 26 dk / 105 kW' yazıyor; Škoda basın verisi 63/59 kWh, 24 dk. Türkiye sürümü farklı batarya kullanıyor olabilir."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://cdn.skoda-storyboard.com/2025/06/Skoda_Elroq_Technical_data_d5686460.pdf",
+          "title": "Škoda – Elroq teknik veriler (63 / 59 kWh)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.time10to80Min",
+          "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-elroq-press-kit/batteries-and-powertrains-long-range-and-reduced-charging-times-for-an-even-better-customer-experience/",
+          "title": "Škoda Storyboard – Elroq 60 10–80 % 24 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/skoda/elroq-3032",
+          "title": "Fleet News – Elroq 60 165 kW",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.skoda.com.tr/modeller/elroq",
+          "title": "Škoda Türkiye – AC 11 kW",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "skoda-enyaq-85-2025",
+      "make": "Skoda",
+      "model": "Enyaq",
+      "variant": "85",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": 82.0,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 135,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.skoda-storyboard.com/en/press-kits/new-skoda-enyaq-press-kit-2/batteries-and-powertrains-long-range-and-reduced-charging-times-enhance-customer-experience/",
+          "title": "Škoda Storyboard – yeni Enyaq: 85 82/77 kWh, 135 kW, 10–80 % 28 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://www.fleetnews.co.uk/electric-fleet/electric-car-and-van-data/skoda/enyaq-3570",
+          "title": "Fleet News – 11 kW AC",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vw-id3-pro-59-2024",
+      "make": "Volkswagen",
+      "model": "ID.3",
+      "variant": "Pro 59 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 59.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 165,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.volkswagen-newsroom.com/en/press-releases/the-id3-product-line-is-becoming-more-diverse-start-of-pre-sales-for-gtx-pro-and-pure-models-18417",
+          "title": "VW Newsroom – ID.3 Pro 59 kWh (net)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://ev-database.org/car/2213/Volkswagen-ID3-Pro",
+          "title": "EV Database – ID.3 Pro (165 kW, 10–80 % 24 dk; 11 kW AC)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vw-id7-pro-77-2024",
+      "make": "Volkswagen",
+      "model": "ID.7",
+      "variant": "Pro 77 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 175,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.volkswagen-newsroom.com/en/press-releases/new-id7-models-extremely-dynamic-gtx-and-a-wltp-range-of-up-to-709-kilometres-with-the-id7-pro-s-18434",
+          "title": "VW Newsroom – ID.7 Pro 77 kWh, 175 kW, 10–80 % ≈28 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "ac.maxKW",
+          "url": "https://ev-database.org/car/1839/Volkswagen-ID7-Pro",
+          "title": "EV Database – ID.7 Pro 11 kW AC",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "cupra-born-59-2024",
+      "make": "Cupra",
+      "model": "Born",
+      "variant": "59 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 59.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 165,
+        "connector": "CCS2",
+        "time10to80Min": 24,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.cupra.com/en-ie/cars/born-2025/born-with-e-boost-packs",
+          "title": "CUPRA – Born 59 kWh, 165 kW DC'de 10–80 % ≈24 dk; 11 kW AC",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "cupra-born-77-2024",
+      "make": "Cupra",
+      "model": "Born",
+      "variant": "77 kWh",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 175,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Bazı kaynaklar 77 kWh için 135 kW / 33 dk veriyor (eski model yılı).",
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.cupra.com/en-ie/cars/born-2025/born-with-e-boost-packs",
+          "title": "CUPRA – Born 77 kWh, 175 kW DC'de 10–80 % ≈28 dk; 11 kW AC",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "audi-q4-45-quattro-2024",
+      "make": "Audi",
+      "model": "Q4 e-tron",
+      "variant": "45 quattro",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": 82.0,
+        "usableKWh": 77.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 400,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 175,
+        "connector": "CCS2",
+        "time10to80Min": 28,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1292/file_en/e14d3bf3b5d821e3d7be3c0bb58de427379bf403/eTD-Audi-Q4-45-e-tron-quattro-210kW_241106.pdf",
+          "title": "Audi MediaCenter – Q4 45 e-tron quattro teknik veriler (82/77 kWh, 11/175 kW, 28 dk)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "audi-q6-etron-quattro-2024",
+      "make": "Audi",
+      "model": "Q6 e-tron",
+      "variant": "quattro",
+      "years": {
+        "from": 2024,
+        "to": null
+      },
+      "marketTR": false,
+      "battery": {
+        "grossKWh": 100.0,
+        "usableKWh": 94.9,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": 800,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 270,
+        "connector": "CCS2",
+        "time10to80Min": 21,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": "800 V araç: 400 V istasyonlarda batarya bölünerek şarj olur (bank charging), güç düşer."
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Türkiye satışı doğrulanmadı."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.audi-mediacenter.com/en/the-audi-q6-e-tron-electric-mobility-on-a-new-level-15929/battery-and-charging-15933",
+          "title": "Audi MediaCenter – Q6 e-tron batarya ve şarj (100 / 94,9 kWh, 270 kW, 21 dk, 11 kW AC)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "renault-5-etech-52-2025",
+      "make": "Renault",
+      "model": "5 E-Tech",
+      "variant": "52 kWh",
+      "years": {
+        "from": 2025,
+        "to": null
+      },
+      "marketTR": true,
+      "battery": {
+        "grossKWh": null,
+        "usableKWh": 52.0,
+        "usableIsEstimated": false,
+        "chemistry": "unknown",
+        "architectureV": null,
+        "nominalV": null
+      },
+      "ac": {
+        "maxKW": 11,
+        "phases": 3,
+        "maxCurrentA": 16,
+        "taperStartSoC": null,
+        "options": []
+      },
+      "dc": {
+        "maxKW": 100,
+        "connector": "CCS2",
+        "time10to80Min": null,
+        "time20to80Min": null,
+        "curve": null,
+        "curveSource": "estimated",
+        "notes400V": null
+      },
+      "efficiencyOverride": null,
+      "notes": [
+        "Renault yalnız %15–80 süresini veriyor (30 dk); eğri ölçeklenmeden üretildi.",
+        "Renault Türkiye sayfasındaki DC süresi 'sertifikasyon bekleniyor' notlu."
+      ],
+      "sources": [
+        {
+          "field": "battery.usableKWh",
+          "url": "https://www.go-electra.com/cs/newsroom/charging-time-guide/",
+          "title": "Electra – Renault 5 52 kWh net, 11 kW AC, 100 kW DC",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "dc.maxKW",
+          "url": "https://www.renault.ie/electric-vehicles/r5-e-tech-electric/charging-solutions.html",
+          "title": "Renault IE – %15–80 30 dk",
+          "accessed": "2026-12-08"
+        },
+        {
+          "field": "variant",
+          "url": "https://www.renault.com.tr/elektrikli-araclar/r5-e-tech-elektrikli.html",
+          "title": "Renault Türkiye – R5 E-Tech 52 kWh",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "confidence": "low"
+    }
+  ]
+}
